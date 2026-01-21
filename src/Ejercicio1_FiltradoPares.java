@@ -42,4 +42,14 @@ public class Ejercicio1_FiltradoPares {
     
     return other;
    }
+
+   public static void main(String[] args) {
+       int[]a = {1,2,3,4,5,6,7,8};
+       int[]b = {10,11,12,13,14,15};
+
+       int[]c = parNumber(a, b);
+       for (int index = 0; index < c.length; index++) {
+            System.out.println(c[index]);
+       }
+   }
 }
